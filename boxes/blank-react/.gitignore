@@ -2,7 +2,6 @@
 !.yarn/releases
 
 node_modules
-dist
-artifacts
+dest
+src/artifacts
 src/contracts/target
-src/contracts/log
